@@ -9,10 +9,16 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <Link to="/" className="flex items-center space-x-2 group">
-              <span className="text-xl font-bold text-white">
-                Sri Radha Infotech Pvt Ltd.
-              </span>
+            <Link to="/" className="flex items-center space-x-3 group">
+              <img src="/src/assets/logo.png" alt="Sri Radha Infotech" className="h-12 w-auto" />
+              <div className="flex flex-col">
+                <span className="text-xl font-bold text-white" style={{ fontFamily: 'Georgia, serif' }}>
+                  Sri Radha
+                </span>
+                <span className="text-base font-bold text-white tracking-wider">
+                  INFOTECH
+                </span>
+              </div>
             </Link>
             <p className="text-primary-200 text-sm">
               Empowering businesses with cutting-edge digital solutions. From web development to digital marketing, we drive growth through innovation.

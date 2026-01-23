@@ -25,7 +25,6 @@ import {
 import TestimonialSlider from '../components/TestimonialSlider';
 import StatsCounter from '../components/StatsCounter';
 import ServiceCard from '../components/ServiceCard';
-import TechPartner from '../components/TechPartner';
 
 const Home: React.FC = () => {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
@@ -168,15 +167,13 @@ const Home: React.FC = () => {
   return (
     <div className="animate-fade-in">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-primary-600 via-primary-700 to-primary-900 text-white py-24 lg:py-32 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-primary-900/50 to-transparent"></div>
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMzAiLz48L2c+PC9nPjwvc3ZnPg==')] opacity-20"></div>
+      <section className="relative bg-primary-900 text-white py-24 lg:py-32 overflow-hidden">
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="animate-slide-up">
               <h1 className="text-5xl lg:text-7xl font-extrabold mb-6 leading-tight tracking-tight">
                 Grow Your Business with 
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-400 to-accent-300"> Digital Excellence</span>
+                <span className="text-accent-400"> Digital Excellence</span>
               </h1>
               <p className="text-xl lg:text-2xl text-primary-100 mb-10 leading-relaxed">
                 From stunning websites to powerful marketing campaigns, we provide comprehensive digital solutions that drive growth and success for businesses across Canada and beyond.
@@ -206,14 +203,14 @@ const Home: React.FC = () => {
       </section>
 
       {/* Stats Section */}
-      <section className="py-16 bg-gradient-to-b from-white to-secondary-50">
+      <section className="py-16 bg-pink-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <StatsCounter stats={stats} />
         </div>
       </section>
 
       {/* Services Section */}
-      <section className="py-24 bg-white">
+      <section className="py-24 bg-pink-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-20">
             <h2 className="text-4xl lg:text-5xl font-extrabold text-primary-900 mb-6">
@@ -241,7 +238,7 @@ const Home: React.FC = () => {
       </section>
 
       {/* Why Choose Us Section */}
-      <section className="py-24 bg-gradient-to-b from-secondary-50 to-white">
+      <section className="py-24 bg-pink-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
@@ -251,7 +248,7 @@ const Home: React.FC = () => {
               <div className="space-y-8">
                 {whyChooseUs.map((item, index) => (
                   <div key={index} className="flex space-x-5 group">
-                    <div className="bg-gradient-to-br from-accent-500 to-accent-600 w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0 shadow-lg shadow-accent-500/30 group-hover:scale-110 transition-transform">
+                    <div className="bg-accent-500 w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0 shadow-lg transition-transform">
                       <item.icon className="h-7 w-7 text-white" />
                     </div>
                     <div>
@@ -273,11 +270,8 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* Tech Partner Section */}
-      <TechPartner />
-
       {/* Testimonials Section */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-pink-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-primary-900 mb-4">
@@ -295,7 +289,7 @@ const Home: React.FC = () => {
       </section>
 
       {/* Company Highlights Section */}
-      <section className="py-24 bg-gradient-to-b from-white to-secondary-50">
+      <section className="py-24 bg-pink-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-20">
             <h2 className="text-4xl lg:text-5xl font-extrabold text-primary-900 mb-6">
@@ -312,7 +306,7 @@ const Home: React.FC = () => {
                 key={index}
                 className="bg-white rounded-2xl p-10 shadow-lg border border-secondary-200 hover:shadow-2xl hover:border-primary-300 transition-all duration-300 transform hover:-translate-y-3 text-center group"
               >
-                <div className="bg-gradient-to-br from-primary-600 to-primary-700 group-hover:from-accent-500 group-hover:to-accent-600 w-20 h-20 rounded-2xl flex items-center justify-center mb-6 mx-auto shadow-lg shadow-primary-500/30 transition-all group-hover:scale-110">
+                <div className="bg-primary-900 w-20 h-20 rounded-2xl flex items-center justify-center mb-6 mx-auto shadow-lg transition-all">
                   <highlight.icon className="h-10 w-10 text-white" />
                 </div>
                 <h3 className="text-2xl font-bold text-primary-900 mb-4">
@@ -362,7 +356,7 @@ const Home: React.FC = () => {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-24 bg-white">
+      <section className="py-24 bg-pink-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-20">
             <div className="flex justify-center mb-6">
@@ -425,8 +419,7 @@ const Home: React.FC = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-gradient-to-br from-primary-700 via-primary-800 to-primary-900 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMzAiLz48L2c+PC9nPjwvc3ZnPg==')] opacity-20"></div>
+      <section className="py-24 bg-primary-900 text-white relative overflow-hidden">
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl lg:text-5xl font-extrabold mb-6">
             Ready to Grow Your Business?

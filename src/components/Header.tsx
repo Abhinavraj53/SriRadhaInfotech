@@ -20,10 +20,16 @@ const Header: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2 group">
-            <span className="text-xl font-bold bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent">
-              Sri Radha Infotech Pvt Ltd.
-            </span>
+          <Link to="/" className="flex items-center space-x-3 group">
+            <img src="/src/assets/logo.png" alt="Sri Radha Infotech" className="h-16 w-auto" />
+            <div className="flex flex-col">
+              <span className="text-2xl font-bold text-primary-900" style={{ fontFamily: 'Georgia, serif' }}>
+                Sri Radha
+              </span>
+              <span className="text-xl font-bold text-primary-900 tracking-wider">
+                INFOTECH
+              </span>
+            </div>
           </Link>
 
           {/* Desktop Navigation */}
@@ -47,7 +53,7 @@ const Header: React.FC = () => {
           <div className="hidden md:block">
             <Link
               to="/contact"
-              className="bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white px-6 py-2.5 rounded-xl font-semibold transition-all shadow-lg shadow-primary-500/20 hover:shadow-xl hover:shadow-primary-500/30"
+              className="bg-primary-600 hover:bg-primary-700 text-white px-6 py-2.5 rounded-xl font-semibold transition-all shadow-lg"
             >
               Get Quote
             </Link>

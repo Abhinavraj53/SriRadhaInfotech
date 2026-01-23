@@ -340,8 +340,7 @@ const Services: React.FC = () => {
   return (
     <div className="animate-fade-in">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-primary-900 to-primary-800 text-white py-20 overflow-hidden">
-        <div className="absolute inset-0 bg-black/20"></div>
+      <section className="relative bg-primary-900 text-white py-20 overflow-hidden">
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="animate-slide-up">
             <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
@@ -365,7 +364,7 @@ const Services: React.FC = () => {
       </section>
 
       {/* Main Services Section */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-pink-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-primary-900 mb-4">
@@ -481,7 +480,7 @@ const Services: React.FC = () => {
 
 
       {/* Process Section */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-pink-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-primary-900 mb-4">
